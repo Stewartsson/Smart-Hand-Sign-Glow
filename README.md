@@ -17,11 +17,11 @@ Mahalakshmi P - HTML,CSS,JAVA Coder
 
 Narmathakavi C S - 3D Integration and Hardware Design
 
-🚀 Project Overview
+# 🚀 Project Overview
 
 The Smart Sign Language Glove V2 translates gestures into spoken audio instantly. It replaces expensive flex sensors with a 5-bit binary touch sensor array, cutting costs by 95%. Powered by an ESP32, it hosts its own offline web server. Listeners connect via WiFi and use their native browser—no apps or internet required for true accessibility.
 
-✨ Key Innovations
+# ✨ Key Innovations
 
 Zero-Install (App-Free): The glove acts as an independent localized web server (SoftAP). The listener uses their smartphone's native browser to receive translations. No app downloads required.
 
@@ -31,7 +31,7 @@ The 5-Bit Binary System: By utilizing 5 capacitive touch sensors, the glove maps
 
 Cost-Effective Design: Swapping traditional $15 flex sensors for $0.20 TTP223 capacitive touch sensors brings the total hardware build cost to under ₹1,500.
 
-🛠️ Hardware & Components
+# 🛠️ Hardware & Components
 
 Microcontroller: ESP32 (WROOM-32 / C3 SuperMini)
 
@@ -41,7 +41,7 @@ Power: 3.7V LiPo Battery with TP4056 Type-C Charging Module
 
 Base: Standard lightweight nylon/cotton glove
 
-💻 Software & Technologies Used
+# 💻 Software & Technologies Used
 
 Firmware: C++ (Arduino IDE)
 
@@ -51,7 +51,7 @@ Frontend: HTML, CSS, JavaScript (Embedded in ESP32 Flash via PROGMEM)
 
 Audio Synthesis: Native JavaScript speechSynthesis API
 
-🔌 Quick Start & How to Use
+# 🔌 Quick Start & How to Use
 
 Power On: Flip the battery switch to turn on the ESP32.
 
